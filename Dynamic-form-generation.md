@@ -1,0 +1,5 @@
+# Question: Does it make sense to use dynamic form generation within this PWA, and if so what would that look like?
+We should define a static form first. A static form is simply a form that is hard-coded into a page/component of the PWA. You cannot add a new form field for example without changing the PWA code.
+Dynamic form generation on the other had means having the PWA dynamically build a form that will be used to work with the data. The think is that when the PWA requests data from the data API, the data AS WELL AS the data definitions are sent to the PWA. The PWA then reads the data definitions and creates the form based on the data being sent from the API.
+
+Does this make sense? Maybe. However this depends primarily on what needs to be accomplished within the PWA. At the very least if provides us some flexibility when working with data structure that may change depending on conditions and users.
