@@ -1,0 +1,2 @@
+# indexedDb
+In my opinion the Svelte store should only be used to reference the indexedDb connection. The db table name could also be defined in the store, however this will prevent you from dynamically loading table connections since you need to import them from the store into your component, so I prefer to store database table names and keypaths (and unique id if needed) within a 'settings' table in our indexedDb.
